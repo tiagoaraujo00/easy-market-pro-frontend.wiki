@@ -57,3 +57,10 @@ Seções de Conteúdo:
 
 Fundo das Seções: Cinza Claro (#F5F5F5)
 Texto Principal: Cinza Escuro (#333333)
+
+
+Fonte Principal:
+
+Roboto
+Uso: Texto principal, cabeçalhos, botões.
+Descrição: Fonte moderna e altamente legível, ideal para interfaces de usuário.
