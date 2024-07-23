@@ -1,7 +1,7 @@
 # Bem-vindo ao EasyMarket PRO
 
 ## O que deve ser construído
-- ToDo(./to-do)
+- ToDo (./to-do)
 
 ## Visão Geral do Negócio
 - Receita Total do Mês
