@@ -2,6 +2,8 @@
 
 ## Estrutura
 
+- [Positivus Landing Page Design (Figma)](https://www.figma.com/design/Ag3oZugxq2dY4m93BEbLjF/Positivus-Landing-Page-Design-(Community)?node-id=25-145&t=gbKFTHnP9VAcSm5h-0)
+
 ### Header (Cabeçalho)
 - [ ] **Título**: Nome do sistema ou título da página.
 - [ ] **Logo**: Identidade visual do sistema, geralmente no canto superior esquerdo.
