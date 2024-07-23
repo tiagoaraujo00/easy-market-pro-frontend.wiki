@@ -1,9 +1,9 @@
 # Bem-vindo ao Market Management System
 
 ## Visão Geral do Negócio
-- Receita Total do Mês: R$ 15,000
-- Despesa Total do Mês: R$ 10,000
-- Lucro do Mês: R$ 5,000
+- Receita Total do Mês
+- Despesa Total do Mês
+- Lucro do Mês
 
 ## Indicadores de Saúde Financeira
 - Gráfico de Receita
