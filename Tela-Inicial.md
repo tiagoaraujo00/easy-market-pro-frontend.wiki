@@ -1,4 +1,4 @@
-# Bem-vindo ao Market Management System
+# Bem-vindo ao EasyMarket PRO
 
 ## Visão Geral do Negócio
 - Receita Total do Mês
