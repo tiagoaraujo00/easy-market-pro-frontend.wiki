@@ -6,9 +6,9 @@
 - Lucro do Mês: R$ 5,000
 
 ## Indicadores de Saúde Financeira
-![Gráfico de Receita](#)
-![Gráfico de Despesa](#)
-![Gráfico de Lucro](#)
+- Gráfico de Receita
+- Gráfico de Despesa
+- Gráfico de Lucro
 
 ## Ações Rápidas
 - [Registrar Nova Receita](#)
