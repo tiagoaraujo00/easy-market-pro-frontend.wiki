@@ -1,5 +1,7 @@
 # Bem-vindo ao EasyMarket PRO
 
+## Detalhes da estrutura e conteúdo da página inicial(./detalhes-da-estrutura)
+
 ## Visão Geral do Negócio
 - Receita Total do Mês
 - Despesa Total do Mês
