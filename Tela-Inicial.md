@@ -3,6 +3,9 @@
 ## O que deve ser construído
 - [ToDo](./to-do)
 
+## Design: Cores e Fontes
+- [Cores e Fontes](./cores-e-fontes)
+
 ## Visão Geral do Negócio
 - Receita Total do Mês
 - Despesa Total do Mês
