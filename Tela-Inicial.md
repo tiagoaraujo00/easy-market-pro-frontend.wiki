@@ -1,6 +1,7 @@
 # Bem-vindo ao EasyMarket PRO
 
-## Detalhes da estrutura e conteúdo da página inicial(./detalhes-da-estrutura)
+## O que deve ser construído
+- ToDo(./to-do)
 
 ## Visão Geral do Negócio
 - Receita Total do Mês
