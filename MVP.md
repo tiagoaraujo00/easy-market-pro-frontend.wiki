@@ -1,8 +1,12 @@
-# MVP (Produto Mínimo Viável)
+# Produto Mínimo Viável (MVP)
 
 ## Funcionalidades Básicas
-- Dashboard financeiro
-- Registro de receitas e despesas
-- Cadastro de produtos e ingredientes
-- Cálculo de custo de produção
-- Sugestão de preços
+- [Dashboard Financeiro](./Dashboard-Financeiro)
+- [Registro de Receitas e Despesas](./Registro-de-Receitas-e-Despesas)
+- [Cadastro de Produtos e Ingredientes](./Cadastro-de-Produtos-e-Ingredientes)
+- [Cálculo de Custo de Produção](./Calculo-de-Custo-de-Producao)
+- [Sugestão de Preços](./Sugestao-de-Precos)
+
+## Metas de Curto Prazo
+- Implementação das funcionalidades básicas mencionadas.
+- Testes iniciais para garantir a funcionalidade.
