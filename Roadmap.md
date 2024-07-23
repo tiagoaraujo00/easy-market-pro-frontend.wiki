@@ -19,7 +19,7 @@
 3. **Criar Documentação Inicial**:
    - Adicionar documentos de planejamento (`objetivos-escopo.md`, `mvp.md`, `roadmap.md`) na pasta `docs`.
 
-## Fase 2: Desenvolvimento do MVP Básico (Semana 2)
+## Fase 2: Desenvolvimento da Tela Inicial e MVP Básico (Semana 2)
 
 **Objetivos**:
 - Desenvolver funcionalidades básicas do MVP.
