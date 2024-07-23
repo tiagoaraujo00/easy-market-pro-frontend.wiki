@@ -11,20 +11,20 @@
 - Gráfico de Lucro
 
 ## Ações Rápidas
-- [Registrar Nova Receita](#)
-- [Registrar Nova Despesa](#)
-- [Adicionar Novo Produto](#)
-- [Calcular Custo de Produção](#)
-- [Visualizar Dashboard Completo](#)
+- Registrar Nova Receita
+- Registrar Nova Despesa
+- Adicionar Novo Produto
+- Calcular Custo de Produção
+- Visualizar Dashboard Completo
 
 ## Notícias e Atualizações
 - **Última Notícia 1**: Novo recurso de cálculo de custo disponível.
 - **Última Notícia 2**: Lembrete: Verifique seu estoque semanalmente.
-- [Ver todas as notícias](#)
+- Ver todas as notícias
 
 ## Dicas e Sugestões
-- [Veja Dicas de Gerenciamento](#)
+- Veja Dicas de Gerenciamento
 
 ## Feedback e Suporte
-- [Enviar Feedback](#)
-- [Central de Ajuda](#)
+- Enviar Feedback
+- Central de Ajuda
