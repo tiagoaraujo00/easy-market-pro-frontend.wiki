@@ -1,6 +1,7 @@
 # Produto Mínimo Viável (MVP)
 
 ## Funcionalidades Básicas
+- [Tela Inicial](./Tela-Inicial)
 - [Dashboard Financeiro](./Dashboard-Financeiro)
 - [Registro de Receitas e Despesas](./Registro-de-Receitas-e-Despesas)
 - [Cadastro de Produtos e Ingredientes](./Cadastro-de-Produtos-e-Ingredientes)
