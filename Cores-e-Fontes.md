@@ -1,4 +1,5 @@
 Paleta de Cores Simplificada
+
 Azul Escuro (#003366)
 
 Uso: Cabeçalhos, botões primários, e elementos importantes.
